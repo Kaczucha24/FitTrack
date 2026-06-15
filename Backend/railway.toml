@@ -3,6 +3,6 @@ builder = "nixpacks"
 buildCommand = "chmod +x gradlew && ./gradlew bootJar -x test"
 
 [deploy]
-startCommand = "java -jar build/libs/fittrack-1.0.0.jar"
+startCommand = "java -jar build/libs/fittrack-backend-1.0.0.jar"
 healthcheckPath = "/swagger-ui.html"
 restartPolicyType = "ON_FAILURE"
